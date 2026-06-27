@@ -1,5 +1,6 @@
 CS 300 Portfolio Reflection
-1. What was the problem you were solving in the projects for this course?
+
+1.What was the problem you were solving in the projects for this course?
 The main problem was designing and building an advising assistance program for ABC University (ABCU). The advisors needed a fast and efficient way to load a list of computer science courses from a CSV file,
 search for specific courses to see their prerequisites, and print the entire curriculum in strict alphanumeric order.
 
